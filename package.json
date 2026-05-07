@@ -1,0 +1,1 @@
+{"name":"defi-yield-farming","version":"1.0.0","scripts":{"compile":"hardhat compile","test":"hardhat test","deploy":"hardhat run scripts/deploy.ts","deploy:sepolia":"hardhat run scripts/deploy.ts --network sepolia"},"devDependencies":{"@nomicfoundation/hardhat-toolbox":"^4.0.0","@openzeppelin/contracts":"^5.0.2","hardhat":"^2.22.2","dotenv":"^16.4.5"}}
